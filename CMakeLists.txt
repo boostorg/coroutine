@@ -41,7 +41,7 @@ target_link_libraries(boost_coroutine
 )
 
 target_compile_definitions(boost_coroutine
-  PUBLIC BOOST_COROUTINE_NO_LIB
+  PUBLIC BOOST_COROUTINE_NO_LIB BOOST_COROUTINES_NO_LIB
   PRIVATE BOOST_COROUTINE_SOURCE BOOST_COROUTINES_SOURCE
 )
 
